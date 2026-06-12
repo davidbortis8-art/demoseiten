@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leistungen – Weber Gartenbau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Weber <span>Gartenbau</span></a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="leistungen.html" class="active">Leistungen</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="kontakt.html" class="nav-cta">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Leistungen</div>
+      <h1>Unsere Leistungen</h1>
+      <p>Vom ersten Entwurf bis zur laufenden Pflege – wir begleiten Ihren Garten in jeder Phase.</p>
+    </div>
+  </header>
+
+  <!-- LEISTUNG 1 -->
+  <section>
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <div class="section-label">Gestaltung</div>
+          <h2 class="section-title">Gartengestaltung & Neuanlagen</h2>
+          <p style="color:var(--text-leicht); margin-bottom:1rem;">Sie bauen neu oder wünschen eine komplette Umgestaltung? Wir entwickeln ein Konzept, das zu Ihrem Haus, Ihrem Grundstück und Ihrem Lebensstil passt.</p>
+          <p style="color:var(--text-leicht); margin-bottom:1.5rem;">Von der Beratung vor Ort über die Planung bis zur Umsetzung – alles aus einer Hand. Inklusive Bepflanzungsplan, Materialwahl und termingerechter Ausführung.</p>
+          <a href="kontakt.html" class="btn-primary">Beratung anfragen</a>
+        </div>
+        <div class="img-placeholder" style="min-height:320px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Foto: Fertige Gartenanlage
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEISTUNG 2 -->
+  <section class="bg-sand">
+    <div class="container">
+      <div class="two-col">
+        <div class="img-placeholder" style="min-height:320px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Foto: Gartenpflege / Rasenmähen
+        </div>
+        <div>
+          <div class="section-label">Pflege</div>
+          <h2 class="section-title">Gartenpflege & Unterhalt</h2>
+          <p style="color:var(--text-leicht); margin-bottom:1rem;">Ihr Garten braucht regelmässige Aufmerksamkeit. Wir übernehmen den Unterhalt – zuverlässig, sauber und zu fairen Konditionen.</p>
+          <p style="color:var(--text-leicht); margin-bottom:0.5rem;"><strong>Unsere Pflege umfasst:</strong></p>
+          <p style="color:var(--text-leicht); margin-bottom:1.5rem;">Rasenmähen und Vertikutieren, Heckenschnitt und Baumschnitt, Unkrautbekämpfung und Düngung, Herbst- und Frühjahrskuren, Laubräumung und Winterdienst.</p>
+          <a href="kontakt.html" class="btn-primary">Pflegevertrag anfragen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEISTUNG 3 -->
+  <section>
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <div class="section-label">Bau</div>
+          <h2 class="section-title">Umgebungsarbeiten & Hartgestaltung</h2>
+          <p style="color:var(--text-leicht); margin-bottom:1rem;">Terrassen, Wege, Mauern, Treppen, Zäune, Sichtschutz – wir bauen die Strukturen, die Ihren Garten komplett machen.</p>
+          <p style="color:var(--text-leicht); margin-bottom:1.5rem;">Ob Naturstein, Beton, Holz oder Metall – wir beraten Sie zur besten Materialwahl und setzen alles fachgerecht um. Langlebig, ästhetisch und pflegeleicht.</p>
+          <a href="kontakt.html" class="btn-primary">Projekt besprechen</a>
+        </div>
+        <div class="img-placeholder" style="min-height:320px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Foto: Terrasse / Natursteinmauer
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEISTUNG 4 -->
+  <section class="bg-sand">
+    <div class="container">
+      <div class="two-col">
+        <div class="img-placeholder" style="min-height:320px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Foto: Bewässerungssystem
+        </div>
+        <div>
+          <div class="section-label">Technik</div>
+          <h2 class="section-title">Bewässerung & Beleuchtung</h2>
+          <p style="color:var(--text-leicht); margin-bottom:1rem;">Automatische Bewässerungssysteme halten Ihren Garten auch im Hochsommer grün – ohne dass Sie einen Finger rühren müssen.</p>
+          <p style="color:var(--text-leicht); margin-bottom:1.5rem;">Dazu bieten wir professionelle Gartenbeleuchtung: stimmungsvolle Akzente, Wegebeleuchtung und Sicherheitslicht – energieeffizient mit LED.</p>
+          <a href="kontakt.html" class="btn-primary">Offerte anfragen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Projekt im Kopf?</h2>
+      <p>Erzählen Sie uns davon – die Erstberatung ist kostenlos und unverbindlich.</p>
+      <a href="kontakt.html" class="btn-white">Kontakt aufnehmen</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Weber <span>Gartenbau</span></a>
+        <p class="footer-desc">Professionelle Gartengestaltung und -pflege in Baar und der Region Zug.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+41791234567">+41 79 123 45 67</a></li>
+          <li><a href="mailto:info@weber-gartenbau.ch">info@weber-gartenbau.ch</a></li>
+          <li>Gartenweg 5, 6340 Baar</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Weber Gartenbau AG</div>
+  </footer>
+
+  <a href="tel:+41791234567" class="mobile-call">📞 Jetzt anrufen</a>
+  <script>
+    window.addEventListener('scroll', () => document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20));
+    document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => document.querySelector('.nav-links').classList.remove('open')));
+  </script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über uns – Weber Gartenbau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Weber <span>Gartenbau</span></a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a href="ueber-uns.html" class="active">Über uns</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="kontakt.html" class="nav-cta">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Über uns</div>
+      <h1>Über uns</h1>
+      <p>Seit 2008 gestalten und pflegen wir Gärten in der Region Zug – mit Leidenschaft, Handwerk und einem Auge fürs Detail.</p>
+    </div>
+  </header>
+
+  <!-- STORY -->
+  <section>
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <div class="section-label">Unsere Geschichte</div>
+          <h2 class="section-title">Vom Ein-Mann-Betrieb zum regionalen Partner</h2>
+          <p style="color:var(--text-leicht); margin-bottom:1rem;">Was 2008 mit einem Transporter und einer Leidenschaft für Pflanzen begann, ist heute ein eingespieltes Team von 8 Mitarbeitenden. Gründer <strong>Thomas Weber</strong> hat den Betrieb aufgebaut mit einem einfachen Prinzip: Jeder Garten bekommt die gleiche Sorgfalt – egal ob Reihenhausgarten oder Firmenanlage.</p>
+          <p style="color:var(--text-leicht); margin-bottom:1rem;">Wir sind in Baar verwurzelt und kennen die Region, das Klima und den Boden. Das macht den Unterschied: Wir pflanzen, was hier wächst, und bauen, was hier hält.</p>
+          <p style="color:var(--text-leicht);">Heute betreuen wir über 300 Gärten in der Region und sind stolz auf jede einzelne Empfehlung, die uns weitergebracht hat.</p>
+        </div>
+        <div class="img-placeholder" style="min-height:380px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:50px;height:50px;"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Foto: Inhaber im Garten oder Team bei der Arbeit
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="bg-sand">
+    <div class="container">
+      <div class="section-label">Meilensteine</div>
+      <h2 class="section-title">Unser Weg</h2>
+      <div class="timeline" style="margin-top:2rem; max-width:600px;">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2008</div>
+          <div class="timeline-text">Gründung als Einzelfirma durch Thomas Weber in Baar</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2012</div>
+          <div class="timeline-text">Erster Lehrling und Umwandlung in die Weber Gartenbau AG</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2016</div>
+          <div class="timeline-text">Team wächst auf 5 Mitarbeitende – erster Grossprojekt-Auftrag</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2020</div>
+          <div class="timeline-text">Neues Firmenfahrzeug und Ausbau der Pflegeabteilung</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2024</div>
+          <div class="timeline-text">300+ abgeschlossene Projekte und 8 Teammitglieder</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WERTE -->
+  <section>
+    <div class="container">
+      <div class="section-label">Was uns ausmacht</div>
+      <h2 class="section-title">Unsere Werte</h2>
+      <p class="section-desc">Drei Prinzipien, die jeden Auftrag leiten.</p>
+      <div class="card-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="card" style="text-align:center;">
+          <div class="card-icon" style="margin:0 auto 1.2rem; font-size:2rem; background:none;">🤝</div>
+          <h3>Persönlich</h3>
+          <p>Kein Callcenter, keine anonyme Hotline. Sie sprechen direkt mit den Leuten, die Ihren Garten machen.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="card-icon" style="margin:0 auto 1.2rem; font-size:2rem; background:none;">⏰</div>
+          <h3>Zuverlässig</h3>
+          <p>Wenn wir Donnerstag sagen, meinen wir Donnerstag. Termintreue ist für uns nicht verhandelbar.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="card-icon" style="margin:0 auto 1.2rem; font-size:2rem; background:none;">🌿</div>
+          <h3>Nachhaltig</h3>
+          <p>Wir arbeiten mit einheimischen Pflanzen, vermeiden unnötige Chemie und denken langfristig.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Lernen Sie uns kennen</h2>
+      <p>Wir beraten Sie gerne persönlich vor Ort – kostenlos und unverbindlich.</p>
+      <a href="kontakt.html" class="btn-white">Termin vereinbaren</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Weber <span>Gartenbau</span></a>
+        <p class="footer-desc">Professionelle Gartengestaltung und -pflege in Baar und der Region Zug.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+41791234567">+41 79 123 45 67</a></li>
+          <li><a href="mailto:info@weber-gartenbau.ch">info@weber-gartenbau.ch</a></li>
+          <li>Gartenweg 5, 6340 Baar</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Weber Gartenbau AG</div>
+  </footer>
+
+  <a href="tel:+41791234567" class="mobile-call">📞 Jetzt anrufen</a>
+  <script>
+    window.addEventListener('scroll', () => document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20));
+    document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => document.querySelector('.nav-links').classList.remove('open')));
+  </script>
+</body>
+</html>

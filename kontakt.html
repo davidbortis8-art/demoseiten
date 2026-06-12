@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Weber Gartenbau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Weber <span>Gartenbau</span></a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="kontakt.html" class="nav-cta active">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Kontakt</div>
+      <h1>Kontakt aufnehmen</h1>
+      <p>Rufen Sie uns an, schreiben Sie uns oder füllen Sie das Formular aus – wir melden uns innert 24 Stunden.</p>
+    </div>
+  </header>
+
+  <!-- KONTAKT -->
+  <section class="bg-dark">
+    <div class="container">
+      <div class="kontakt-grid">
+        <div>
+          <div class="section-label">Erreichbarkeit</div>
+          <h2 class="section-title" style="margin-bottom:2rem;">So erreichen Sie uns</h2>
+
+          <div class="kontakt-item">
+            <div class="kontakt-icon">📞</div>
+            <div>
+              <div class="kontakt-label">Telefon</div>
+              <div class="kontakt-value"><a href="tel:+41791234567">+41 79 123 45 67</a></div>
+            </div>
+          </div>
+
+          <div class="kontakt-item">
+            <div class="kontakt-icon">✉️</div>
+            <div>
+              <div class="kontakt-label">E-Mail</div>
+              <div class="kontakt-value"><a href="mailto:info@weber-gartenbau.ch">info@weber-gartenbau.ch</a></div>
+            </div>
+          </div>
+
+          <div class="kontakt-item">
+            <div class="kontakt-icon">📍</div>
+            <div>
+              <div class="kontakt-label">Adresse</div>
+              <div class="kontakt-value">Weber Gartenbau AG<br>Gartenweg 5<br>6340 Baar</div>
+            </div>
+          </div>
+
+          <div class="kontakt-item">
+            <div class="kontakt-icon">🕐</div>
+            <div>
+              <div class="kontakt-label">Bürozeiten</div>
+              <div class="kontakt-value">Mo – Fr: 07:00 – 17:30 Uhr<br>Sa: nach Vereinbarung</div>
+            </div>
+          </div>
+
+          <div style="margin-top:1.5rem; padding:1.2rem; background:rgba(255,255,255,0.04); border-radius:10px; border:1px solid rgba(255,255,255,0.08);">
+            <p style="color:rgba(255,255,255,0.7); font-size:0.9rem;">💡 <strong style="color:var(--weiss);">Tipp:</strong> Schicken Sie uns gerne Fotos Ihres Gartens per WhatsApp an die obige Nummer – so können wir Ihnen schneller eine erste Einschätzung geben.</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="color:var(--weiss); margin-bottom:1.5rem; font-size:1.15rem;">Offerte anfragen</h3>
+          <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <input type="text" name="vorname" placeholder="Vorname *" required>
+              <input type="text" name="nachname" placeholder="Nachname *" required>
+            </div>
+            <input type="email" name="email" placeholder="E-Mail-Adresse *" required>
+            <input type="tel" name="telefon" placeholder="Telefonnummer">
+            <input type="text" name="ort" placeholder="Ort (z.B. Baar, Cham, Zug)">
+            <textarea name="nachricht" placeholder="Beschreiben Sie kurz Ihr Projekt oder Anliegen... *" required></textarea>
+            <button type="submit" class="btn-primary" style="align-self:flex-start;">Anfrage senden</button>
+            <p style="color:rgba(255,255,255,0.35); font-size:0.78rem; margin-top:0.25rem;">Ihre Daten werden vertraulich behandelt und nicht an Dritte weitergegeben.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER -->
+  <section style="padding:0;">
+    <div class="img-placeholder" style="min-height:350px; border-radius:0; border:none;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:50px;height:50px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Hier kommt eine Google Maps Einbettung rein<br>
+      <span style="font-size:0.75rem; opacity:0.6;">(Google Maps Embed-Code vom Kunden einfügen)</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Weber <span>Gartenbau</span></a>
+        <p class="footer-desc">Professionelle Gartengestaltung und -pflege in Baar und der Region Zug.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+41791234567">+41 79 123 45 67</a></li>
+          <li><a href="mailto:info@weber-gartenbau.ch">info@weber-gartenbau.ch</a></li>
+          <li>Gartenweg 5, 6340 Baar</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 Weber Gartenbau AG</div>
+  </footer>
+
+  <a href="tel:+41791234567" class="mobile-call">📞 Jetzt anrufen</a>
+  <script>
+    window.addEventListener('scroll', () => document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20));
+    document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => document.querySelector('.nav-links').classList.remove('open')));
+  </script>
+</body>
+</html>
